@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+*.local
+.vscode/
+.idea/
+.DS_Store
+# Google Cloud service-account keys
+service-account*.json
